@@ -126,10 +126,16 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
 
     // Open "+ Criar" / "Create" / "Start a post" / "Começar publicação"
     const startPostSelectors = [
+      'button:has-text("Começar publicação")',
+      '[role="button"]:has-text("Começar publicação")',
+      'a:has-text("Começar publicação")',
+      'span:text-is("Começar publicação")',
+      'p:text-is("Começar publicação")',
+      'button:has-text("Start a post")',
+      '[role="button"]:has-text("Start a post")',
+      'a:has-text("Start a post")',
       'button:has-text("Criar")',
       'button:has-text("Create")',
-      'button:has-text("Start a post")',
-      'button:has-text("Começar publicação")',
       'button:has-text("Criar publicação")',
       'button.share-box-feed-entry__trigger',
     ];
@@ -172,18 +178,28 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
       }
     }
 
-    // Click "Add a document" / "Adicione um documento" (may be inside "Mais" / "More")
+    // Click "Add a document" / "Adicione um documento" / "Documento" (may be inside "Mais" / "More" / "Expandir tipos de conteúdo")
     const docBtnSelectors = [
       'div[role="dialog"] button[aria-label="Adicione um documento"]',
       'div[role="dialog"] button[aria-label="Add a document"]',
-      'div[role="dialog"] button[aria-label*="documento" i]',
-      'div[role="dialog"] button[aria-label*="document" i]',
+      'a[aria-label="Documento"]',
+      'a[aria-label="Document"]',
+      'button[aria-label="Adicione um documento"]',
+      'button[aria-label="Add a document"]',
+      'button[aria-label="Documento"]',
+      'button[aria-label="Document"]',
+      'a[aria-label*="documento" i]',
+      'a[aria-label*="document" i]',
+      'button[aria-label*="documento" i]',
+      'button[aria-label*="document" i]',
+      '[role="button"]:has-text("Documento")',
+      '[role="button"]:has-text("Document")',
     ];
 
     const findDocBtn = async () => {
       for (const sel of docBtnSelectors) {
         const loc = page.locator(sel).first();
-        if (await loc.isVisible({ timeout: 600 }).catch(() => false)) return loc;
+        if (await loc.isVisible({ timeout: 500 }).catch(() => false)) return loc;
       }
       return null;
     };
@@ -191,9 +207,11 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
     let docBtn = await findDocBtn();
     if (!docBtn) {
       const moreBtn = page
-        .locator('div[role="dialog"] button[aria-label="Mais"], div[role="dialog"] button[aria-label="More"]')
+        .locator(
+          'button[aria-label="Expandir tipos de conteúdo"], button[aria-label*="Expand" i], div[role="dialog"] button[aria-label="Mais"], div[role="dialog"] button[aria-label="More"]'
+        )
         .first();
-      if (await moreBtn.isVisible({ timeout: 2000 }).catch(() => false)) {
+      if (await moreBtn.isVisible({ timeout: 2500 }).catch(() => false)) {
         await moreBtn.click();
         await page.waitForTimeout(1200);
         docBtn = await findDocBtn();
@@ -208,7 +226,7 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
     // Choose carousel.pdf via filechooser
     const chooseFileBtn = page
       .locator(
-        'div[role="dialog"] button:has-text("Selecionar arquivo"), div[role="dialog"] label:has-text("Selecionar arquivo"), div[role="dialog"] button:has-text("Choose file"), div[role="dialog"] label:has-text("Choose file"), div[role="dialog"] button:has-text("Escolher arquivo"), div[role="dialog"] label:has-text("Escolher arquivo")'
+        'button:has-text("Selecionar arquivo"), label:has-text("Selecionar arquivo"), button:has-text("Choose file"), label:has-text("Choose file"), button:has-text("Escolher arquivo"), label:has-text("Escolher arquivo")'
       )
       .first();
     await chooseFileBtn.waitFor({ state: 'visible', timeout: 10000 });
@@ -223,7 +241,7 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
     // Fill Document Title
     const titleInput = page
       .locator(
-        'div[role="dialog"] input[placeholder*="descriptive title" i], div[role="dialog"] input[placeholder*="título" i], div[role="dialog"] input[type="text"]'
+        'input[placeholder*="descriptive title" i], input[placeholder*="título" i], div[role="dialog"] input[type="text"]'
       )
       .first();
     if (await titleInput.isVisible({ timeout: 3000 }).catch(() => false)) {
@@ -233,15 +251,13 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
 
     // Click Done / Concluído
     const doneBtn = page
-      .locator(
-        'div[role="dialog"] button:has-text("Done"), div[role="dialog"] button:has-text("Concluído"), div[role="dialog"] button:has-text("Avançar")'
-      )
+      .locator('button:text-is("Concluído"), button:text-is("Done"), button:has-text("Concluído"), button:has-text("Done"), div[role="dialog"] button:has-text("Avançar")')
       .first();
     await doneBtn.click();
     await page.waitForTimeout(2000);
 
     // Enter LinkedIn caption
-    const editor = page.locator('div[role="dialog"] div.ql-editor, div[role="dialog"] div[role="textbox"][contenteditable="true"]').first();
+    const editor = page.locator('div.ql-editor, div[role="textbox"][contenteditable="true"], [contenteditable="true"]').first();
     await editor.waitFor({ state: 'visible', timeout: 10000 });
     await editor.click();
     await page.keyboard.insertText(caption);
@@ -256,12 +272,8 @@ async function runPublishMode(dirArg, pageUrl, dryRun, headless) {
       return;
     }
 
-    // Click Post / Publicar
-    const postBtn = page
-      .locator(
-        'div[role="dialog"] button.share-actions__primary-action, div[role="dialog"] button:text-is("Post"), div[role="dialog"] button:text-is("Publicar")'
-      )
-      .first();
+    // Click Post / Publicar (exact accessible name avoids matching "Publicar para qualquer pessoa" or hidden buttons)
+    const postBtn = page.getByRole('button', { name: /^(Publicar|Post)$/ }).last();
     await postBtn.click();
     console.log('Clicked Post / Publicar on LinkedIn — waiting for confirmation...');
     await page.waitForTimeout(6000);

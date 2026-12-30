@@ -255,6 +255,41 @@ const sharedStyles = `
     display: block;
   }
 
+  .brand-mark-cover {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    border: 1.5px solid rgba(176, 141, 60, 0.55);
+    background: #FFFFFF;
+    padding: 14px 32px;
+    border-radius: 999px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #0D1B3D;
+    box-shadow: 0 8px 22px rgba(13, 27, 61, 0.05);
+  }
+
+  .brand-mark-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #B08D3C;
+    flex-shrink: 0;
+  }
+
+  .brand-mark-footer {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #0D1B3D;
+  }
+
   .swipe {
     display: inline-flex;
     align-items: center;
@@ -974,11 +1009,17 @@ function renderBullets(items = [], compact = false) {
     .join('')}</div>`;
 }
 
-function renderSlideHtml(slide, index, total, logoDataUri) {
+function renderSlideHtml(slide, index, total, logoDataUri, brandText = null) {
   const counter = `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+  const coverBrand = brandText
+    ? `<div class="brand-mark-cover"><span class="brand-mark-dot"></span><span>${escapeHtml(brandText)}</span></div>`
+    : `<img class="cover-logo" src="${logoDataUri}" alt="Freemann Web Services Global" />`;
+  const footerBrand = brandText
+    ? `<div class="brand-mark-footer"><span class="brand-mark-dot"></span><span>${escapeHtml(brandText)}</span></div>`
+    : `<img class="footer-logo" src="${logoDataUri}" alt="Freemann Web Services Global" />`;
   const footer = `
     <div class="footer">
-      <img class="footer-logo" src="${logoDataUri}" alt="Freemann Web Services Global" />
+      ${footerBrand}
       <div class="swipe"><span>SWIPE</span><span class="arrow">→</span></div>
     </div>
   `;
@@ -986,7 +1027,7 @@ function renderSlideHtml(slide, index, total, logoDataUri) {
   if (slide.type === 'cover') {
     return `
       <div class="slide slide-cover">
-        <img class="cover-logo" src="${logoDataUri}" alt="Freemann Web Services Global" />
+        ${coverBrand}
         <div class="cover-center">
           <div class="eyebrow">${escapeHtml(slide.eyebrow)}</div>
           <h1>${formatRich(slide.headline)}</h1>
@@ -1000,7 +1041,7 @@ function renderSlideHtml(slide, index, total, logoDataUri) {
   if (slide.type === 'cta') {
     return `
       <div class="slide slide-cta">
-        <img class="cover-logo" src="${logoDataUri}" alt="Freemann Web Services Global" />
+        ${coverBrand}
         <div class="cta-center">
           <div class="eyebrow">${escapeHtml(slide.eyebrow)}</div>
           <h1>${formatRich(slide.headline)}</h1>
@@ -1265,7 +1306,7 @@ function main() {
 
   const renderedParts = slides.map((slide, idx) => ({
     file: slide.file || `${String(idx + 1).padStart(2, '0')}_${slide.type}.png`,
-    htmlPart: renderSlideHtml(slide, idx, total, logoDataUri),
+    htmlPart: renderSlideHtml(slide, idx, total, logoDataUri, spec.brand_text || null),
   }));
 
   if (!args.skipPng) {

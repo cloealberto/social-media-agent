@@ -30,6 +30,10 @@ scripts/.tmp-debug/
 *.log
 npm-debug.log*
 
+# Personal LinkedIn showcase posts (kept local, separate from Freemann page posts)
+output/personal-*/
+output/linkedin-showcase_*/
+
 # OS junk
 .DS_Store
 Thumbs.db
