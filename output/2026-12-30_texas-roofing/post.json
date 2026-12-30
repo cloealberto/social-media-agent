@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-30",
+  "niche": "Roofing",
+  "region": "Texas",
+  "document_title": "Roofing Websites: SEO, AEO, GEO & AI Search Guide",
+  "gbp_cover": {
+    "eyebrow": "FOR SOUTHWEST FLORIDA ROOFERS",
+    "headline": "Google isn’t the only place\nhomeowners find *a roofer.*",
+    "subtitle": "How SEO, AEO, GEO & AI Search win high-ticket roofing calls across Naples, Fort Myers, Cape Coral & Bonita Springs.",
+    "footer": "freemannsites.com · Free Live Preview"
+  },
+  "slides": [
+    {
+      "file": "01_cover.png",
+      "type": "cover",
+      "eyebrow": "FOR TEXAS ROOFING COMPANIES",
+      "headline": "Google isn’t the only\nplace homeowners find\n*a roofer anymore.*",
+      "subtitle": "How SEO, AEO, GEO & LLMO work together to win high-ticket roofing calls.",
+      "alt_text": "Freemann Web Services Global cover slide for Texas roofing companies: Google isn't the only place homeowners find a roofer anymore."
+    },
+    {
+      "file": "02_new_search_behavior.png",
+      "type": "search-pills",
+      "eyebrow": "HOW HOMEOWNERS SEARCH",
+      "headline": "One storm hits. Here’s\nwhat they *type next.*",
+      "queries": [
+        "roof leak repair near me",
+        "hail damage roof inspection Dallas",
+        "metal roof replacement Austin",
+        "best rated roofer in Houston"
+      ],
+      "insight": "Today they ask **Google, Maps, ChatGPT, and Gemini** — and call the first contractor that looks clear and trustworthy.",
+      "alt_text": "Local Texas roofing search queries homeowners type into Google, Maps, ChatGPT, and Gemini after storms."
+    },
+    {
+      "file": "03_the_search_stack.png",
+      "type": "grid-2x2",
+      "eyebrow": "THE NEW SEARCH STACK",
+      "headline": "Four layers that get\nyou *found first.*",
+      "cards": [
+        {
+          "title": "SEO",
+          "subtitle": "GOOGLE SEARCH",
+          "desc": "Clean pages, fast mobile load, and service keywords that rank."
+        },
+        {
+          "title": "AEO",
+          "subtitle": "DIRECT ANSWERS",
+          "desc": "Short, factual FAQs built for snippets and voice search."
+        },
+        {
+          "title": "GEO",
+          "subtitle": "LOCAL AUTHORITY",
+          "desc": "City pages and Maps signals tied to every area you serve."
+        },
+        {
+          "title": "LLMO",
+          "subtitle": "AI CITATIONS",
+          "desc": "Clear brand details AI models trust enough to recommend."
+        }
+      ],
+      "closing": "They don’t replace each other. They **stack** to keep your roofing phone ringing.",
+      "alt_text": "Four-part search stack for roofing contractors: SEO for Google Search, AEO for direct answers, GEO for local authority, and LLMO for AI citations."
+    },
+    {
+      "file": "04_seo_service_pages.png",
+      "type": "url-list",
+      "eyebrow": "LAYER 1 · SEO & GEO",
+      "headline": "Separate pages for\nevery *roofing service.*",
+      "badge": "EXAMPLE · ROOFING",
+      "urls": [
+        "yourroofing.com/**roof-replacement**",
+        "yourroofing.com/**storm-hail-damage**",
+        "yourroofing.com/**emergency-roof-repair**",
+        "yourroofing.com/**commercial-flat-roofing**"
+      ],
+      "bullets": [
+        "One generic **“Services”** page rarely ranks for high-value jobs.",
+        "Dedicated pages match **exact homeowner intent** — and convert faster."
+      ],
+      "alt_text": "Example dedicated roofing service page URLs for roof replacement, storm hail damage, emergency roof repair, and commercial flat roofing."
+    },
+    {
+      "file": "05_aeo_faq_answers.png",
+      "type": "faq-card",
+      "eyebrow": "LAYER 2 · AEO",
+      "headline": "Answers Google & AI\ncan *quote directly.*",
+      "badge": "EXAMPLE · FAQ SCHEMA",
+      "faqs": [
+        {
+          "q": "How long does a full roof replacement take?",
+          "a": "Most residential shingle replacements finish in ==1–2 days==, including tear-off, underlayment, and full magnet cleanup."
+        },
+        {
+          "q": "Do you inspect hail and wind damage for free?",
+          "a": "Yes. We document shingle, flashing, and gutter damage with photos and walk you through clear repair or replacement options."
+        }
+      ],
+      "bullets": [
+        "Short, plain-English answers win **Featured Snippets** and **AI Overviews**.",
+        "Paired with **FAQ Schema** so search engines read your expertise cleanly."
+      ],
+      "alt_text": "Example roofing FAQ section formatted with direct answers and FAQ schema for Google Featured Snippets and AI Overviews."
+    },
+    {
+      "file": "06_llmo_entity_consistency.png",
+      "type": "comparison",
+      "eyebrow": "LAYER 3 · GBP & LLMO",
+      "headline": "Why AI skips *half*\nof local roofers.",
+      "groups": [
+        {
+          "status": "bad",
+          "label": "CONFLICTING SIGNALS · SKIPPED BY AI",
+          "rows": [
+            { "key": "WEBSITE", "value": "Lone Star Roof Co." },
+            { "key": "GOOGLE MAPS", "value": "Lone Star Roofing LLC" },
+            { "key": "DIRECTORIES", "value": "Old phone & missing cities" }
+          ]
+        },
+        {
+          "status": "good",
+          "label": "CONSISTENT ENTITY · RECOMMENDED",
+          "rows": [
+            { "key": "NAME & PHONE", "value": "100% identical everywhere" },
+            { "key": "CATEGORIES", "value": "Synced to website pages" },
+            { "key": "SERVICE AREAS", "value": "Dedicated Texas city pages" }
+          ]
+        }
+      ],
+      "closing": "When every profile agrees, **Google Maps and AI assistants recommend you with confidence.**",
+      "alt_text": "Comparison of conflicting local business signals skipped by AI versus consistent website, Google Business Profile, and directory data recommended by Google Maps and AI."
+    },
+    {
+      "file": "07_conversion_checklist.png",
+      "type": "checklist",
+      "eyebrow": "BUILT TO CONVERT",
+      "headline": "Visibility means nothing\nwithout *booked calls.*",
+      "lead": "Every Freemann roofing website ships with the conversion foundation already built in:",
+      "bullets": [
+        "**Dedicated Texas city pages** (Dallas, Austin, Houston, San Antonio & suburbs) built for local intent.",
+        "**Fast mobile load times** so storm-stressed homeowners never bounce.",
+        "**Click-to-call & instant inspection forms** visible above the fold on every page.",
+        "**Trust proof front and center** — real project photos, warranties, and verified reviews."
+      ],
+      "tags": ["SEO", "AEO", "GEO", "LLMO", "GBP SYNERGY"],
+      "alt_text": "Roofing website conversion checklist covering Texas city pages, fast mobile speed, click-to-call inspection forms, and visible trust proof."
+    },
+    {
+      "file": "08_cta.png",
+      "type": "cta",
+      "eyebrow": "BUILT FOR ROOFING CONTRACTORS",
+      "headline": "See your new roofing\nsite *before you pay.*",
+      "subtitle": "Built around your exact services & service areas.\nFree live online preview. No upfront payment.",
+      "domain": "freemannsites.com",
+      "email": "hello@freemannsites.com",
+      "dm_line": "Comment or DM us **“PREVIEW”**",
+      "footnote": "Freemann Web Services Global · Built for Local Service Businesses",
+      "alt_text": "Freemann Web Services Global call to action for roofing contractors: see a free live online website preview with no upfront payment at freemannsites.com."
+    }
+  ]
+}

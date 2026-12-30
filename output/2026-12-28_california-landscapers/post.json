@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-28",
+  "niche": "Landscaping",
+  "region": "California",
+  "document_title": "California Landscaping Websites: SEO & AI Search Guide",
+  "slides": [
+    {
+      "file": "01_cover.png",
+      "type": "cover",
+      "eyebrow": "FOR CALIFORNIA LANDSCAPERS",
+      "headline": "Start the new year with\na website that brings\n*more customers.*",
+      "subtitle": "How Freemann websites are built, and what they do for your landscaping business.",
+      "alt_text": "Freemann Web Services Global cover slide for California landscapers: Start the new year with a website that brings more customers."
+    },
+    {
+      "file": "02_why_it_matters.png",
+      "type": "search-pills",
+      "eyebrow": "WHY IT MATTERS",
+      "headline": "Your next customer is\n*searching right now.*",
+      "queries": [
+        "landscaper near me",
+        "drought-tolerant landscaping Sacramento",
+        "sprinkler repair San Diego",
+        "best landscaper in Orange County"
+      ],
+      "insight": "More and more of them ask AI, too. **Google AI Overviews now has 2.5B+ monthly users.**",
+      "footnote": "Source: Google (via NP Digital, Nov 2026).",
+      "alt_text": "Local California landscaping search queries on Google and AI Overviews reaching 2.5B+ monthly users."
+    },
+    {
+      "file": "03_our_process.png",
+      "type": "process",
+      "eyebrow": "OUR PROCESS",
+      "headline": "How your site is *built.*",
+      "steps": [
+        { "num": "01", "title": "Plan around you", "desc": "Your services, your cities, your customers." },
+        { "num": "02", "title": "Design to impress", "desc": "Premium, mobile-ready, built to convert." },
+        { "num": "03", "title": "Build SEO in", "desc": "Search structure on every page, from day one." },
+        { "num": "04", "title": "Preview it free", "desc": "See your live site online before you pay." }
+      ],
+      "alt_text": "Freemann 4-step website process: plan around you, design to impress, build SEO in, and preview it free."
+    },
+    {
+      "file": "04_service_pages.png",
+      "type": "url-list",
+      "eyebrow": "THE STRUCTURE · 1",
+      "headline": "One page for every\n*service.*",
+      "badge": "EXAMPLE · LANDSCAPING",
+      "urls": [
+        "yourlandscaping.com/**lawn-care**",
+        "yourlandscaping.com/**irrigation-repair**",
+        "yourlandscaping.com/**drought-tolerant-landscaping**",
+        "yourlandscaping.com/**tree-trimming**"
+      ],
+      "bullets": [
+        "**Service pages** that match what customers actually search."
+      ],
+      "alt_text": "Example dedicated landscaping service page URLs for lawn care, irrigation repair, drought-tolerant landscaping, and tree trimming."
+    },
+    {
+      "file": "05_city_pages.png",
+      "type": "city-grid",
+      "eyebrow": "THE STRUCTURE · 2",
+      "headline": "One page for every *city*\nyou serve.",
+      "badge": "EXAMPLE · CALIFORNIA",
+      "cities": [
+        "Sacramento",
+        "San Diego",
+        "Los Angeles",
+        "Orange County",
+        "San Jose",
+        "Fresno"
+      ],
+      "bullets": [
+        "**Location pages** written for each service area.",
+        "Show up for **“landscaper near me”** and city searches."
+      ],
+      "alt_text": "Dedicated California city pages for Sacramento, San Diego, Los Angeles, Orange County, San Jose, and Fresno."
+    },
+    {
+      "file": "06_on_page_seo.png",
+      "type": "serp-card",
+      "eyebrow": "THE STRUCTURE · 3",
+      "headline": "On-page SEO, *built in.*",
+      "serp": {
+        "url": "yourlandscaping.com › landscaping › sacramento",
+        "title": "Landscaping in Sacramento, CA | Your Landscaping Co.",
+        "desc": "Lawn care, irrigation repair and drought-tolerant landscaping. Request a free quote today."
+      },
+      "bullets": [
+        "**Title tags & meta descriptions** that win the click.",
+        "**Clear H1–H3 headings** and clean URLs.",
+        "**Fast and mobile-ready** on every device."
+      ],
+      "alt_text": "Google search result preview showing on-page SEO title tag, meta description, and clean URL structure for a Sacramento landscaper."
+    },
+    {
+      "file": "07_ai_answers_faq.png",
+      "type": "faq-card",
+      "eyebrow": "THE STRUCTURE · 4",
+      "headline": "Answers *AI can use.*",
+      "badge": "EXAMPLE · FAQ SECTION",
+      "faqs": [
+        {
+          "q": "How much does lawn care cost in Sacramento?",
+          "a": "Most monthly lawn care plans cost ==$X–$Y==, depending on lawn size and service frequency."
+        },
+        {
+          "q": "Do you install drought-tolerant landscaping?",
+          "a": "Yes. We design and install water-wise landscapes with low-water plants."
+        }
+      ],
+      "bullets": [
+        "**FAQ sections** written as short, direct answers.",
+        "Built for **Google and AI answers** like ChatGPT."
+      ],
+      "alt_text": "Example landscaping FAQ section formatted with short direct answers for Google and AI search tools like ChatGPT."
+    },
+    {
+      "file": "08_business_benefits.png",
+      "type": "grid-2x2",
+      "eyebrow": "THE BENEFITS",
+      "headline": "What it means for *your\nbusiness.*",
+      "cards": [
+        { "title": "Get found", "desc": "On Google and in AI answers." },
+        { "title": "Look\npremium", "desc": "A first impression that earns trust." },
+        { "title": "Get more\nquotes", "desc": "Quote forms and click-to-call on every page." },
+        { "title": "Work 24/7", "desc": "Your site sells while you’re on the job." }
+      ],
+      "alt_text": "Four business benefits of a Freemann website: get found, look premium, get more quotes, and work 24/7."
+    },
+    {
+      "file": "09_cta.png",
+      "type": "cta",
+      "eyebrow": "YEAR-END PRICING · LIMITED TIME",
+      "headline": "Start the year with a site\nthat *works for you.*",
+      "subtitle": "Lock in year-end pricing.\nFree online preview. No upfront payment.",
+      "domain": "freemannsites.com",
+      "email": "hello@freemannsites.com",
+      "dm_line": "Or DM us **“PREVIEW”**",
+      "footnote": "Source: Google (via NP Digital, Nov 2026).",
+      "alt_text": "Freemann Web Services Global call to action: lock in year-end pricing with a free online preview and no upfront payment at freemannsites.com."
+    }
+  ]
+}

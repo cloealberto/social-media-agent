@@ -1,0 +1,59 @@
+[
+  {
+    "date": "2026-12-28",
+    "niche": "Landscaping",
+    "region": "California",
+    "content_pillar": "seo-ai-search",
+    "hook_style": "search-behavior",
+    "layouts_used": [
+      "cover",
+      "search-pills",
+      "process",
+      "url-list",
+      "city-grid",
+      "serp-card",
+      "faq-card",
+      "grid-2x2",
+      "cta"
+    ],
+    "topic_angle": "Year-end / New Year website structure for California landscapers (service pages, city pages, on-page SEO, AI-ready FAQs, free live preview)",
+    "slide_count": 9,
+    "output_folder": "output/2026-12-28_california-landscapers",
+    "status": "published",
+    "instagram_url": "https://www.instagram.com/freemannwebservicesglobal/p/DhgMeyqGiuY/",
+    "facebook_crosspost": "auto",
+    "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7543401052738334720/"
+  },
+  {
+    "date": "2026-12-30",
+    "niche": "Roofing",
+    "region": "Texas",
+    "content_pillar": "seo-ai-search",
+    "hook_style": "search-behavior",
+    "layouts_used": [
+      "cover",
+      "search-pills",
+      "grid-2x2",
+      "url-list",
+      "faq-card",
+      "comparison",
+      "checklist",
+      "cta"
+    ],
+    "topic_angle": "The New Search Stack for Texas roofing companies (SEO + AEO + GEO + LLMO, dedicated service pages, FAQ schema, GBP/NAP entity consistency, conversion checklist, free live preview)",
+    "slide_count": 8,
+    "output_folder": "output/2026-12-30_texas-roofing",
+    "status": "published",
+    "instagram_url": "https://www.instagram.com/freemannwebservicesglobal/p/Dhk6rBoHo6D/",
+    "facebook_crosspost": "auto",
+    "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7544053686038310912/",
+    "gbp_status": "published",
+    "gbp_cities_featured": [
+      "Naples",
+      "Fort Myers",
+      "Cape Coral",
+      "Bonita Springs",
+      "Estero"
+    ]
+  }
+]
